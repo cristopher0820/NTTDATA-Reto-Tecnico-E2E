@@ -12,10 +12,10 @@ E2E Purchase Flow - Saucedemo with Serenity BDD
 Versiones usadas durante el desarrollo:
 - JDK 17
 - Maven 3.9.x
-- Serenity BDD 4.3.4
+- Serenity BDD 2.3.31
 - JUnit 4.13.2
-- Selenium Java 4.18.1
-
+- Selenium Java 3.141.59
+- Cucumber 6.9.1
 
 2. Comandos de instalación
 --------------------------
@@ -46,17 +46,4 @@ Desde la carpeta raíz del proyecto (donde está el pom.xml):
     - Visualiza el carrito.
     - Completa el formulario de compra.
     - Finaliza la compra y valida el mensaje:
-        "THANK YOU FOR YOUR ORDER".
-
-
-4. Información adicional
-------------------------
-- El archivo de configuración de Serenity se encuentra en:
-    serenity.properties
-  donde se define el navegador (Chrome) y la URL base del sistema bajo prueba.
-- Los Page Objects utilizados se encuentran en:
-    src/test/java/com/exercise/saucedemo/pages
-- Las clases de pasos (Steps) se encuentran en:
-    src/test/java/com/exercise/saucedemo/steps
-- La suite de pruebas (test runner) se encuentra en:
-    src/test/java/com/exercise/saucedemo/tests/CompletePurchaseTest.java
+        "Thank you for your order!".

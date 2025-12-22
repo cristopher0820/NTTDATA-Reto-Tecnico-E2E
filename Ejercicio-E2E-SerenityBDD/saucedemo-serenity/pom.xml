@@ -17,10 +17,11 @@
         <maven.compiler.target>17</maven.compiler.target>
 
         <!-- Versions -->
-        <serenity.version>3.9.4</serenity.version>
-        <selenium.version>4.8.3</selenium.version>
+        <serenity.version>2.3.31</serenity.version>
+        <selenium.version>3.141.59</selenium.version>
         <assertj.version>3.24.2</assertj.version>
     </properties>
+    
 
     <dependencies>
 
@@ -70,6 +71,36 @@
             <scope>test</scope>
         </dependency>
 
+        <!-- Cucumber + Serenity integration -->
+        <dependency>
+            <groupId>net.serenity-bdd</groupId>
+            <artifactId>serenity-cucumber6</artifactId>
+            <version>2.3.31</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>io.cucumber</groupId>
+            <artifactId>cucumber-java</artifactId>
+            <version>6.9.1</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>io.cucumber</groupId>
+            <artifactId>cucumber-junit</artifactId>
+            <version>6.9.1</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- Lombok (annotation processing for compatibility with JDK 17) -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.28</version>
+            <scope>provided</scope>
+        </dependency>
+
     </dependencies>
 
     <build>
@@ -83,6 +114,14 @@
                 <configuration>
                     <source>17</source>
                     <target>17</target>
+                    <fork>true</fork>
+                    <annotationProcessorPaths>
+                        <path>
+                            <groupId>org.projectlombok</groupId>
+                            <artifactId>lombok</artifactId>
+                            <version>1.18.28</version>
+                        </path>
+                    </annotationProcessorPaths>
                 </configuration>
             </plugin>
 
@@ -91,6 +130,9 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.2.5</version>
+                <configuration>
+                    <argLine>--add-opens java.base/java.lang=ALL-UNNAMED --add-opens jdk.compiler/com.sun.tools.javac.processing=ALL-UNNAMED</argLine>
+                </configuration>
             </plugin>
 
             <!-- Serenity Reports -->
