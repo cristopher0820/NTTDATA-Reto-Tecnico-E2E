@@ -1,13 +1,12 @@
 /Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/screenplay/ui/CartPageUI.java
-/Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/screenplay/tasks/Login.java
-/Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/screenplay/tasks/FinishOrder.java
-/Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/screenplay/questions/ConfirmationMessage.java
 /Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/screenplay/ui/CheckoutPageUI.java
 /Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/tests/RunCucumberTest.java
+/Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/screenplay/tasks/Login.java
 /Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/screenplay/tasks/GoToCheckout.java
 /Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/screenplay/ui/InventoryPageUI.java
 /Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/screenplay/tasks/AddTwoProducts.java
 /Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/screenplay/ui/LoginPageUI.java
-/Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/tests/CucumberTestSuite.java
+/Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/screenplay/tasks/FinishOrder.java
+/Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/screenplay/questions/ConfirmationMessage.java
 /Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/stepdefinitions/PurchaseStepDefinitions.java
 /Users/cristophercardenas/Documents/GitHub/NTTDATA-Reto-Tecnico-E2E/Ejercicio-E2E-SerenityBDD/saucedemo-serenity/src/test/java/com/exercise/saucedemo/screenplay/tasks/FillCheckoutInfo.java

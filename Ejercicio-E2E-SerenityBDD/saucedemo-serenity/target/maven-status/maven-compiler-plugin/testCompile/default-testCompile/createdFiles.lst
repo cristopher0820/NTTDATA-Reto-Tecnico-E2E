@@ -1,4 +1,3 @@
-com/exercise/saucedemo/tests/CucumberTestSuite.class
 com/exercise/saucedemo/screenplay/questions/ConfirmationMessage.class
 com/exercise/saucedemo/stepdefinitions/PurchaseStepDefinitions.class
 com/exercise/saucedemo/screenplay/tasks/FillCheckoutInfo.class
